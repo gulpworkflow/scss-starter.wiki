@@ -1,5 +1,4 @@
-# Components
-This guide on naming components is based on the [SUIT approach](https://github.com/suitcss/suit/tree/master/doc)
+_This guide on naming components is based on the [SUIT approach](https://github.com/suitcss/suit/tree/master/doc)_
 
 **Table of contents**
 
